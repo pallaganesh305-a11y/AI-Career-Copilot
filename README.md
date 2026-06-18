@@ -1,4 +1,6 @@
-# TalentFlow AI - Resume Command Center (Foundation)
+# AI Career Copilot
+
+## AI Resume Analyzer & ATS Score Predictor
 
 This repository contains the user interface and application foundation of the TalentFlow AI application, built using Streamlit and styled for a modern, high-fidelity dark theme.
 
